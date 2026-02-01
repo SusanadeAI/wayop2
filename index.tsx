@@ -1,0 +1,2 @@
+// All code has been moved to index.html to prevent CORS/Fetch issues when hosting as a static file.
+// This ensures the application loads correctly in all environments (Github Pages, Netlify, Vercel, or local file system).
